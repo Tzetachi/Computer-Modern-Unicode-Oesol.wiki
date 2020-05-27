@@ -9,8 +9,8 @@
     * ... 
 
 ## 기여자
-* @Tzetachi
-* @minkyuxyz
+* [@Tzetachi](https://github.com/Tzetachi)
+* [@minkyuxyz](https://github.com/minkyuxyz)
 
 ## 커뮤니케이션 채널
 본 repo 의 Wiki, Issues 기능과 Slack workspace를 이용해 소통. 
