@@ -8,3 +8,9 @@
     * 수학용 폰트
     * ... 
 
+## 기여자
+* @Tzetachi
+* @minkyuxyz
+
+## 커뮤니케이션 채널
+본 repo 의 Wiki, Issues 기능과 Slack workspace를 이용해 소통. 
